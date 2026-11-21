@@ -9,9 +9,9 @@
 
 | 平台 | 安装包 |
 | --- | --- |
-| Windows 10 / 11（x64） | `xcopy-0.2.4.zip` |
-| macOS 苹果芯片（M 系列） | `xcopy-0.2.4-macos-arm64.tar.gz` |
-| macOS 英特尔芯片 | `xcopy-0.2.4-macos-x64.tar.gz` |
+| Windows 10 / 11（x64） | `xhelper-0.2.4.zip` |
+| macOS 苹果芯片（M 系列） | `xhelper-0.2.4-macos-arm64.tar.gz` |
+| macOS 英特尔芯片 | `xhelper-0.2.4-macos-x64.tar.gz` |
 
 解压后按包内 `使用说明.txt` 操作：
 
