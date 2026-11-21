@@ -5,21 +5,28 @@
 
 ## 下载安装包
 
-前往 [Releases](https://github.com/GreatSawyer/xhelper/releases/latest) 下载最新的 Windows 客户包（`xhelper-*-windows.zip`）。
+前往 [Releases](https://github.com/GreatSawyer/xhelper/releases/latest) 下载最新客户包：
+
+| 平台 | 安装包 |
+| --- | --- |
+| Windows 10 / 11（x64） | `xcopy-0.2.4.zip` |
+| macOS 苹果芯片（M 系列） | `xcopy-0.2.4-macos-arm64.tar.gz` |
+| macOS 英特尔芯片 | `xcopy-0.2.4-macos-x64.tar.gz` |
 
 解压后按包内 `使用说明.txt` 操作：
 
-1. 安装插件：`chrome://extensions` → 开发者模式 → 加载已解压的扩展程序 → 选择 `extension` 文件夹
-2. 填写 DeepSeek Key（可选）：编辑 `.env` 中的 `DEEPSEEK_API_KEY`
-3. 启动服务：双击 `start-server.bat`，或 `start-server-hidden.vbs` 静默运行
-4. 激活授权：插件选项页复制机器码 → 粘贴授权码 → 导入
-5. 在程序打开的 Chrome 窗口里登录一次 X
+1. **macOS 首次运行**：双击 `setup.command` 完成去隔离与本地签名（Windows 跳过）
+2. **安装插件**：`chrome://extensions` → 开发者模式 → 加载已解压的扩展程序 → 选择 `extension` 文件夹
+3. **填写 DeepSeek Key（可选）**：编辑 `.env` 中的 `DEEPSEEK_API_KEY`
+4. **启动服务**：Windows 双击 `start-server.bat`（或 `start-server-hidden.vbs` 静默运行）；macOS 双击 `start-server.command`（或 `start-server-hidden.command`）
+5. **激活授权**：插件选项页复制机器码 → 粘贴授权码 → 导入
+6. **在程序打开的 Chrome 窗口里登录一次 X**
 
 ## 版本与授权
 
-- 首次运行自动开启 3 天试用：手动创作全流程可用，自动创作需正式授权
-- 授权为离线一机一码，换电脑需重新签发，到期时间不变
-- 支持 Windows 10 / 11
+- 首次运行自动获得 **30 条 thread 试用额度**（不限时间）：试用期可用手动创作，自动创作需正式授权
+- 授权为离线一机一码（Ed25519 验签），换电脑需重新签发，到期时间不变
+- 支持 Windows 10 / 11 与 macOS 12+（Apple 芯片 / Intel）
 
 ## 相关链接
 
