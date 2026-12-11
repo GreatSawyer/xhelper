@@ -5,8 +5,10 @@
 
 ## 下载安装包
 
-前往 [发布](https://github.com/GreatSawyer/xhelper/releases/latest) 下载最新客户包： 
-**上面不提供安装包了 免费试用找群作者要密码** ：https://bcnmzhj7bvqn.feishu.cn/wiki/Pl8JwpPeXiChqgkZfYdcoeiKnIe
+
+** 免费试用找群作者要密码** ：[https://bcnmzhj7bvqn.feishu.cn/wiki/Pl8JwpPeXiChqgkZfYdcoeiKnIe](https://xiaoyukejiku.lanzoub.com/b030qsj9zc)
+
+**需要辅导请报名训练营**  https://bcnmzhj7bvqn.feishu.cn/wiki/Pl8JwpPeXiChqgkZfYdcoeiKnIe
 
 | 平台 | 安装包 |
 | --- | --- |
