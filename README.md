@@ -8,6 +8,8 @@
 
 **免费试用找群作者要密码** ：[https://bcnmzhj7bvqn.feishu.cn/wiki/Pl8JwpPeXiChqgkZfYdcoeiKnIe](https://xiaoyukejiku.lanzoub.com/b030qsj9zc)
 
+**作者微信** :Solhawk
+
 **需要辅导请报名训练营**  https://bcnmzhj7bvqn.feishu.cn/wiki/Pl8JwpPeXiChqgkZfYdcoeiKnIe
 
 | 平台 | 安装包 |
